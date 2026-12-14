@@ -1,0 +1,14 @@
+{
+  "commit": "f3107c92a4897bd35247c59ad7fab9acc5568a83",
+  "git_blobs": {
+    "simulator/dexjoco/benchmark6/environments.py": "f6994f31ebf582a3d5a44f24f38155c72a3b2bc5",
+    "simulator/dexjoco/benchmark6/single_hand_hanoi.py": "288b9b72323754ec168ac92e717d1b55f60e89b7",
+    "simulator/dexjoco/benchmark6/success_policy.py": "77c2c11352b05f7d84f09717fc7b993bb713f8f5",
+    "simulator/dexjoco/sim/envs/panda_bimanual_hanoi_env.py": "f13be2a43375d89acb96e5e61870d262845b8263",
+    "simulator/dexjoco/sim/envs/panda_hammer_nail_inspire_base_env.py": "bea29fbdc1592c1b05f0f9816bd408a15d3ced7c",
+    "simulator/dexjoco/sim/envs/panda_pick_bucket_inspire_base_env.py": "4eaa27f836c08e0aa9a7582cf63f0ae2b58038e6",
+    "simulator/dexjoco/sim/envs/xmls/benchmark7_v3_hammer_nail_wuji.xml": "0b5ee826649ed98f85ef07289e3b8072c0b23d60",
+    "simulator/dexjoco/sim/envs/xmls/benchmark7_v3_pick_bucket_wuji.xml": "d7dd737cb047b6c115699f57f718ab1e8de5733c",
+    "simulator/dexjoco/sim/envs/xmls/benchmark7_v3_single_hand_hanoi_inspire_scene_wuji.xml": "93258db88d98ef297d7004a6a06e5c30b370fc64"
+  }
+}

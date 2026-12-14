@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+exec ../agentic_active_vision/code/exp009_wuji_contact_skills/.venv/bin/python -B code/exp003_dexjoco/hanoi.py "$@"
