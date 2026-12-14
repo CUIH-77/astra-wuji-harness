@@ -1,0 +1,19 @@
+scene,shape,mode,side,feedback,result,passed,mount_error_mm,rotation_error_deg,dual_contact_s,peak_rise_mm,hold_min_rise_mm,hold_thumb_and_other_fraction,any_tip,thumb_peak_N,others_peak_N,max_horizontal_mm
+0,36 mm cube,26,left,,preflight,False,,,,,,,,,,
+0,36 mm cube,46,left,,preflight,False,,,,,,,,,,
+0,36 mm cube,fix,left,rejected,executed,False,1.04164,0.32727,0.0,1.02502,-0.10776,0.0,True,0.3817,0.0,4.33
+1,36 mm cube,26,right,,preflight,False,,,,,,,,,,
+1,36 mm cube,46,right,,preflight,False,,,,,,,,,,
+1,36 mm cube,fix,right,rejected,executed,False,0.39691,0.18297,0.082,0.47757,-0.10776,0.0,True,0.4377,0.409,1.75
+2,42 x 80 mm cylinder,26,left,,executed,False,3.27081,0.62716,0.116,4.71609,-0.79169,0.0,True,0.6012,1.0238,25.21
+2,42 x 80 mm cylinder,46,left,,executed,False,0.77202,0.24438,0.0,4.35416,-0.79949,0.0,True,0.0,0.7372,14.87
+2,42 x 80 mm cylinder,fix,left,closed,preflight,False,,,,,,,,,,
+3,42 x 80 mm cylinder,26,right,,executed,False,4.46901,0.8974,0.128,4.84312,-0.76278,0.0,True,0.5517,1.1464,26.55
+3,42 x 80 mm cylinder,46,right,,executed,False,0.7905,0.23707,0.0,3.14512,-0.79463,0.0,True,0.0,0.7182,12.0
+3,42 x 80 mm cylinder,fix,right,closed,preflight,False,,,,,,,,,,
+4,64 x 38 x 60 mm box,26,left,,IK approach,False,,,,,,,,,,
+4,64 x 38 x 60 mm box,46,left,,executed,True,1.34198,0.27278,2.546,74.06868,72.89397,1.0,True,0.7254,0.7902,29.97
+4,64 x 38 x 60 mm box,fix,left,closed,executed,True,1.55217,0.66663,2.98,100.79853,99.57022,1.0,True,1.4095,1.0265,40.91
+5,64 x 38 x 60 mm box,26,right,,IK approach,False,,,,,,,,,,
+5,64 x 38 x 60 mm box,46,right,,executed,False,0.99772,0.17001,0.096,3.83439,-0.10776,0.0,True,0.5889,0.7093,20.62
+5,64 x 38 x 60 mm box,fix,right,closed,executed,True,1.62522,0.60876,3.096,103.21082,101.91774,1.0,True,0.8384,0.948,39.34

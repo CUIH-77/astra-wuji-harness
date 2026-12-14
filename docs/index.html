@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Astra × Wuji｜双手操作实验室</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f1;color:#14282d;font:16px/1.65 system-ui,sans-serif;font-variant-numeric:tabular-nums}main,nav{max-width:1060px;padding:0 5%;margin:auto}nav,.row,.controls{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}nav{padding-block:20px;border-bottom:1px solid #d1d6d2}a{color:#00675e;text-underline-offset:4px}nav b,small{font: bold 13px monospace;letter-spacing:.08em}h1{font-size:clamp(32px,5vw,56px);letter-spacing:-.05em;line-height:1.15;margin:18px 0}h2{margin:0;font-size:25px}header,section{padding:34px 0}p{margin:10px 0;color:#43575b}small{color:#007165}article{background:#10282c;color:white;padding:20px;border-radius:16px;box-shadow:0 14px 35px #122b2e17}article p,article a{color:#c6dfda;font-size:14px}video{width:100%;display:block;background:#091e20;aspect-ratio:4;object-fit:contain;border-radius:6px}select,button{background:#23464a;color:white;border:1px solid #547272;padding:8px;border-radius:6px;font:inherit;font-size:14px;cursor:pointer}button:hover,select:hover{background:#306164}input{flex:1;min-width:80px;accent-color:#66e4bd}.cams{display:flex;text-align:center;color:#98c6bd;font-size:13px;margin:15px 0 5px}.cams span{flex:1}.controls{margin-top:15px}output{display:block;overflow-wrap:anywhere;color:#a4ecda;font:14px/1.5 monospace;margin-top:10px}section{border-bottom:1px solid #ccd6d2}.table{overflow:auto}table{border-collapse:collapse;width:100%;white-space:nowrap;text-align:right}th,td{padding:11px 9px;border-bottom:1px solid #d9ded9}th:first-child,td:first-child{text-align:left}td a{display:inline-block;padding:2px 9px;margin-left:6px;border:1px solid;border-radius:5px;text-decoration:none}.fail{color:#9b482a}tr.active{background:#dcf0e7}footer{padding:28px 0 60px}footer a{margin-right:18px}strong{color:#0b6156}@media(max-width:650px){article{padding:12px}video{aspect-ratio:2.6}select{max-width:100%}header,section{padding:24px 0}.row{align-items:flex-start}.controls{gap:6px}table{font-size:14px}}
+</style>
+<nav><b>ASTRA / WUJI　·　EXP 004</b><a href="https://github.com/CUIH-77/astra-wuji-harness">GitHub ↗</a></nav>
+<main><header><small>YAM × 2　 /　 WUJI HAND 2.2　 /　 RGB × 3</small>
+<h1>抓取失误之后，<br>双手能完成任务吗？</h1>
+<p>9 个新场景，3 种操作条件，1,704 次决策。Astra 在 27 场仿真中完成了 <strong>14 场</strong>。双手两组均通过全部提桶和敲钉子任务，汉诺塔仍未完成。</p></header>
+<article id="player">
+<div class="row"><h2>三视角回放</h2><div><select id="task" aria-label="任务"><option value="hammer">敲钉子</option><option value="bucket">提桶</option><option value="hanoi">汉诺塔</option></select>
+<select id="phase" aria-label="条件"><option value="P1">P1 仅右手</option><option value="P2">P2 双手</option><option value="P3">P3 双手＋视角提示</option></select>
+<select id="scene" aria-label="摆位"><option value="1">摆位 1</option><option value="2">摆位 2</option><option value="3">摆位 3</option></select></div></div>
+<div class="cams"><span>主相机</span><span>左腕</span><span>右腕</span></div>
+<video controls playsinline preload="metadata" id="movie" aria-label="仿真回放"></video>
+<div class="controls"><button id="back">上一步</button><input aria-label="决策步" id="step" min="1" type="range"><button id="next">下一步</button></div>
+<output id="detail"></output><div class="row"><p id="status"></p><a id="download" download>下载 MP4 ↓</a></div>
+<p>视频为 5 fps 预览。被拒绝的动作保留一个静止帧。累计时间包含模型往返和仿真执行。</p>
+</article>
+<section><small>01 / RESULTS</small><h2>三个任务，三种条件</h2><p>P1 固定左臂，P2 可调度双手，P3 额外提示左右腕视角互补。每场最多 120 步。点击摆位编号切换回放。</p>
+<div class="table"><table><thead><tr><th>任务</th><th>条件</th><th>成功</th><th>成功均步</th><th>成功均秒</th><th>摆位回放</th></tr></thead><tbody id="summary"></tbody></table></div>
+<p>三次 P1 提桶都已装入食品盒，随后桶触碰固定左拇指，触发终止规则。单手成绩受工作区干涉影响。每格只有三个样本。</p></section>
+<section><small>02 / RECOVERY</small><h2>恢复执行后，任务进展如何？</h2>
+<p>417 段连续拒绝中，416 段在 5 步内恢复执行。剩余一段用时 6 步。等待也计入执行。</p>
+<p><a href="#hammer_1_P1:38">敲钉子 · 第 38 步</a>　锤子失去抬升，第 51 步重新抬起，第 58 步完成。</p>
+<p><a href="#hanoi_3_P3:27">汉诺塔 · 第 27 步</a>　此后黄盘七次重新抬起，最终仍未叠好。抬升由离线接触与高度判断，无法区分主动放下和意外滑落。</p>
+<p>模型为 gpt-6.3-astra，medium。计时包含思考和通信，二者无法单独拆分。汉诺塔有 6 次超时重连，恢复间隔计入总时间。</p></section>
+<footer><a href="https://github.com/CUIH-77/astra-wuji-harness/blob/main/experiment/exp004_recovery/report.md">实验报告 ↗</a><a href="data/summary.csv">汇总 CSV</a><a href="data/episodes.csv">逐场数据</a><a href="data/steps.csv">逐步计时</a><a href="data/audit.csv">回放校验</a></footer></main>
+<script src="runs.js"></script><script src="player.js"></script></html>

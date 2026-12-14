@@ -1,0 +1,5 @@
+﻿key,step,t,object,link,normal_N,penetration_mm
+hammer_3_P1,32,18.31000000000073,hammer_body,l_index_finger_tip_sensor_frame,19.707955221639285,0.46165342548367505
+hammer_3_P1,32,18.31200000000073,hammer_body,l_index_finger_tip_sensor_frame,0.46914179700377673,0.12671585657050688
+hammer_3_P1,32,18.33200000000072,hammer_body,l_index_finger_tip_sensor_frame,9.852391081655224,0.05644923305489009
+hammer_3_P1,32,18.342000000000713,hammer_body,l_index_finger_tip_sensor_frame,5.427593277003905,0.013945228011725442

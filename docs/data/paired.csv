@@ -1,0 +1,10 @@
+﻿task,comparison,pairs,both_success,success_count_delta,steps_delta_on_both,elapsed_delta_on_both
+hanoi,P2-P1,3,0,0,,
+hanoi,P3-P2,3,0,0,,
+hanoi,P3-P1,3,0,0,,
+bucket,P2-P1,3,0,3,,
+bucket,P3-P2,3,3,0,0.67,-2.47
+bucket,P3-P1,3,0,3,,
+hammer,P2-P1,3,2,1,-16,-220.5
+hammer,P3-P2,3,3,0,-3,47.59
+hammer,P3-P1,3,2,1,-1,-47.14

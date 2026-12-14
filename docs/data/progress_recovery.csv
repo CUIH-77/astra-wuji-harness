@@ -1,0 +1,8 @@
+﻿key,milestone,lost_step,lost_time,reached_again,steps,seconds
+hammer_1_P1,hammer_center_over_130mm,38,338.81762195797637,51,13,120.53
+hanoi_2_P2,red_on_blue_geometry,33,209.08745345799252,,,
+hammer_2_P2,hammer_center_over_130mm,30,175.36817091703415,31,1,3.97
+hammer_1_P2,hammer_center_over_130mm,24,145.69217737484723,42,18,101.51
+hammer_2_P1,hammer_center_over_130mm,40,265.0280456249602,49,9,64.84
+hammer_3_P2,hammer_center_over_130mm,34,199.4115395420231,61,27,148.58
+hammer_3_P2,hammer_center_over_130mm,64,368.5438817916438,71,7,41.29
